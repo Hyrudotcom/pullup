@@ -1,0 +1,22 @@
+# Expo
+node_modules/
+.expo/
+web-build/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Misc
+.env
+.env.local
+.env.development
+.env.production
